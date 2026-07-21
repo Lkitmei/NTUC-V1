@@ -1,0 +1,6 @@
+{
+  "name": "FairPrice Online",
+  "description": "An immersive, high-fidelity grocery shopping platform mirroring FairPrice's signature design system. Includes dynamic Flash Deals, smart category filtering, real-time cart controls, animated transitions, detailed product modals, and a checkout simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
